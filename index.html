@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Pangandaran | Paradise of Java</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-umbrella-beach"></i> GoPangandaran
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="guide.html">Tour Guide?</a></li>
+        </ul>
+        <a href="#booking" class="btn-primary">Book Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Discover Pangandaran</h1>
+        <p>Experience the beauty of West Java's finest beaches, hidden canyons, and culinary delights.</p>
+
+        <!-- Booking Widget -->
+        <div class="booking-widget" id="booking">
+            <div class="booking-tabs">
+                <button class="tab-btn active" onclick="switchTab('hotel')"><i class="fas fa-hotel"></i> Hotels</button>
+                <button class="tab-btn" onclick="switchTab('destination')"><i class="fas fa-map-marked-alt"></i>
+                    Destinations</button>
+                <button class="tab-btn" onclick="switchTab('food')"><i class="fas fa-utensils"></i> Culinary</button>
+            </div>
+
+            <!-- Dynamic Form Content -->
+            <form class="booking-form" id="bookingForm">
+                <!-- Content will be injected via JS, default is Hotel -->
+                <div class="input-group">
+                    <label>Location</label>
+                    <input type="text" placeholder="Where are you going?">
+                </div>
+                <div class="input-group">
+                    <label>Check-in</label>
+                    <input type="date">
+                </div>
+                <div class="input-group">
+                    <label>Guests</label>
+                    <select>
+                        <option>1 Adult</option>
+                        <option>2 Adults</option>
+                        <option>Family (2+2)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search"><i class="fas fa-search"></i> Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="section" id="destinations">
+        <div class="section-title">
+            <h2>Popular Destinations</h2>
+            <p>From sun-kissed beaches to emerald rivers.</p>
+        </div>
+        <div class="grid-container">
+            <div class="card">
+                <img src="data:image/jpeg;base64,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"
+                    alt="Pangandaran Beach">
+                <div class="card-content">
+                    <h3>Pangandaran White Sand</h3>
+                    <p>The main attraction with crystal clear water and beautiful nature reserve.</p>
+                    <a href="#" class="btn-primary" style="font-size: 0.8rem;">Explore</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=600&auto=format&fit=crop"
+                    alt="Green Canyon">
+                <div class="card-content">
+                    <h3>Green Canyon (Cukang Taneuh)</h3>
+                    <p>River tubing and boat tours through stunning emerald waters and stalactites.</p>
+                    <a href="#" class="btn-primary" style="font-size: 0.8rem;">Explore</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1437719417032-8595fd9e9dc6?q=80&w=600&auto=format&fit=crop"
+                    alt="Batu Karas">
+                <div class="card-content">
+                    <h3>Batu Karas Beach</h3>
+                    <p>A surfer's paradise with laid-back vibes and perfect waves for beginners.</p>
+                    <a href="#" class="btn-primary" style="font-size: 0.8rem;">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages -->
+    <section class="section" id="packages" style="background-color: var(--white);">
+        <div class="section-title">
+            <h2>Curated Tour Packages</h2>
+            <p>All-in-one experiences for your perfect holiday.</p>
+        </div>
+        <div class="grid-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?q=80&w=600&auto=format&fit=crop"
+                    alt="Family Package">
+                <div class="card-content">
+                    <h3>Family Fun Weekend</h3>
+                    <p>3D2N | Hotel + Breakfast + Nature Reserve Tour</p>
+                    <span class="price">IDR 2.500.000</span>
+                    <button class="btn-primary" style="width: 100%;">Book Package</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=600&auto=format&fit=crop"
+                    alt="Surfing Package">
+                <div class="card-content">
+                    <h3>Surfing Adventure</h3>
+                    <p>2D1N | Batu Karas Stay + Surf Lessons + Gear</p>
+                    <span class="price">IDR 1.200.000</span>
+                    <button class="btn-primary" style="width: 100%;">Book Package</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1628005372861-5975e533cde2?q=80&w=600&auto=format&fit=crop"
+                    alt="Culinary Package">
+                <div class="card-content">
+                    <h3>Seafood Feast</h3>
+                    <p>1 Day | Market Tour + Cooking Class + Sunset Dinner</p>
+                    <span class="price">IDR 750.000</span>
+                    <button class="btn-primary" style="width: 100%;">Book Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--text-color); color: var(--white); padding: 3rem 5%; text-align: center;">
+        <p>&copy; 2024 GoPangandaran. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

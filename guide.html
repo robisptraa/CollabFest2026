@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Portal | GoPangandaran</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body style="background-color: #f4f7f6;">
+
+    <!-- Navbar (Simplified for App) -->
+    <nav class="navbar" style="position: sticky;">
+        <div class="logo">
+            <i class="fas fa-compass"></i> GuidePro
+        </div>
+        <div class="user-profile">
+            <span style="font-weight: 600; margin-right: 10px;">Hi, Budi Santoso</span>
+            <img src="https://ui-avatars.com/api/?name=Budi+Santoso&background=random" alt="Profile"
+                style="border-radius: 50%; width: 40px; vertical-align: middle;">
+        </div>
+    </nav>
+
+    <div class="guide-layout">
+        <!-- Sidebar -->
+        <aside class="guide-sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> My Schedule</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> Guests</a></li>
+                <li><a href="#"><i class="fas fa-wallet"></i> Earnings</a></li>
+                <li><a href="#"><i class="fas fa-star"></i> Reviews</a></li>
+                <li><a href="index.html" style="margin-top: 2rem; color: #666;"><i class="fas fa-sign-out-alt"></i> Back
+                        to Home</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="guide-main">
+            <h2>Guide Dashboard</h2>
+            <p style="margin-bottom: 2rem; color: #666;">Manage your tours and check your performance.</p>
+
+            <!-- Stats Cards -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Upcoming Tours</p>
+                </div>
+                <div class="stat-card">
+                    <h3>4.9</h3>
+                    <p>Average Rating</p>
+                </div>
+                <div class="stat-card">
+                    <h3>IDR 4.5M</h3>
+                    <p>This Month</p>
+                </div>
+            </div>
+
+            <!-- Recent Requests -->
+            <div class="section-title" style="text-align: left; margin-bottom: 1.5rem;">
+                <h3>Recent Booking Requests</h3>
+            </div>
+
+            <div style="background: white; border-radius: 10px; overflow: hidden; box-shadow: var(--shadow);">
+                <table style="width: 100%; text-align: left; border-collapse: collapse;">
+                    <thead style="background: var(--bg-color);">
+                        <tr>
+                            <th style="padding: 1rem;">Guest</th>
+                            <th style="padding: 1rem;">Date</th>
+                            <th style="padding: 1rem;">Package</th>
+                            <th style="padding: 1rem;">Status</th>
+                            <th style="padding: 1rem;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 1rem;">Sarah Jenkins</td>
+                            <td style="padding: 1rem;">25 Jan 2024</td>
+                            <td style="padding: 1rem;">Green Canyon Tour</td>
+                            <td style="padding: 1rem;"><span
+                                    style="background: #e6fffa; color: #00b4d8; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem;">Pending</span>
+                            </td>
+                            <td style="padding: 1rem;">
+                                <button class="btn-primary"
+                                    style="padding: 0.3rem 0.8rem; font-size: 0.8rem;">Accept</button>
+                            </td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 1rem;">Ahmad Dhani</td>
+                            <td style="padding: 1rem;">28 Jan 2024</td>
+                            <td style="padding: 1rem;">Family Weekend</td>
+                            <td style="padding: 1rem;"><span
+                                    style="background: #e6fffa; color: #2ecc71; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem;">Confirmed</span>
+                            </td>
+                            <td style="padding: 1rem;">
+                                <button
+                                    style="padding: 0.3rem 0.8rem; font-size: 0.8rem; border: 1px solid #ccc; background: white; border-radius: 50px;">Details</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div>Tulisan nya ada</div>
+            <button>Hapus tulisan</button>
+        </main>
+    </div>
+
+</body>
+
+</html>

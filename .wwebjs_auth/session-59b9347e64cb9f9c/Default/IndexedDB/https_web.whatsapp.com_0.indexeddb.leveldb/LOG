@@ -1,0 +1,65 @@
+2026/01/24-15:12:12.858 1babe Reusing MANIFEST /Users/macbook/Documents/Code_Project/CollabFest_Obets/.wwebjs_auth/session-59b9347e64cb9f9c/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/24-15:12:12.859 1babe Recovering log #36
+2026/01/24-15:12:12.865 1babe Reusing old log /Users/macbook/Documents/Code_Project/CollabFest_Obets/.wwebjs_auth/session-59b9347e64cb9f9c/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000036.log 
+2026/01/24-15:12:12.865 1babe Delete type=2 #35
+2026/01/24-15:12:12.866 1babe Delete type=2 #23
+2026/01/24-15:12:13.567 1bad3 Level-0 table #42: started
+2026/01/24-15:12:13.576 1bad3 Level-0 table #42: 121644 bytes OK
+2026/01/24-15:12:13.577 1bad3 Delete type=0 #36
+2026/01/24-15:12:13.579 1babe Manual compaction at level-0 from '\x00\x16\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x17\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.580 1babe Level-0 table #44: started
+2026/01/24-15:12:13.582 1babe Level-0 table #44: 1166 bytes OK
+2026/01/24-15:12:13.584 1babe Delete type=0 #41
+2026/01/24-15:12:13.584 1babe Manual compaction at level-0 from '\x00\x17\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at '\x00\x17\x01\x02\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 20105 : 0
+2026/01/24-15:12:13.585 1babe Compacting 1@0 + 1@1 files
+2026/01/24-15:12:13.590 1babe Generated table #45@0: 3216 keys, 49563 bytes
+2026/01/24-15:12:13.590 1babe Compacted 1@0 + 1@1 files => 49563 bytes
+2026/01/24-15:12:13.592 1babe compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/24-15:12:13.592 1babe Delete type=2 #44
+2026/01/24-15:12:13.593 1babe Manual compaction at level-0 from '\x00\x17\x01\x02\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 20105 : 0 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.593 1babe Level-0 table #47: started
+2026/01/24-15:12:13.595 1babe Level-0 table #47: 1184 bytes OK
+2026/01/24-15:12:13.597 1babe Delete type=0 #43
+2026/01/24-15:12:13.597 1babe Delete type=2 #42
+2026/01/24-15:12:13.598 1babe Manual compaction at level-0 from '\x00\x18\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x19\x00\x00\x00' @ 0 : 0; will stop at '\x00\x18\x05\x02\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 20193 : 0
+2026/01/24-15:12:13.598 1babe Compacting 1@0 + 1@1 files
+2026/01/24-15:12:13.603 1babe Generated table #48@0: 3132 keys, 47899 bytes
+2026/01/24-15:12:13.604 1babe Compacted 1@0 + 1@1 files => 47899 bytes
+2026/01/24-15:12:13.605 1babe compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/24-15:12:13.605 1babe Delete type=2 #47
+2026/01/24-15:12:13.606 1babe Manual compaction at level-0 from '\x00\x18\x05\x02\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 20193 : 0 .. '\x00\x19\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.606 1babe Level-0 table #50: started
+2026/01/24-15:12:13.608 1babe Level-0 table #50: 503 bytes OK
+2026/01/24-15:12:13.609 1babe Delete type=0 #46
+2026/01/24-15:12:13.609 1babe Delete type=2 #45
+2026/01/24-15:12:13.610 1babe Manual compaction at level-0 from '\x00\x12\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1a\x00\x00\x05' @ 20197 : 1
+2026/01/24-15:12:13.610 1babe Compacting 1@0 + 1@1 files
+2026/01/24-15:12:13.615 1babe Generated table #51@0: 3135 keys, 47869 bytes
+2026/01/24-15:12:13.615 1babe Compacted 1@0 + 1@1 files => 47869 bytes
+2026/01/24-15:12:13.616 1babe compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/24-15:12:13.616 1babe Delete type=2 #50
+2026/01/24-15:12:13.617 1babe Manual compaction at level-0 from '\x00\x1a\x00\x00\x05' @ 20197 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.617 1babe Manual compaction at level-1 from '\x00\x12\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1a\x00\x00\x05' @ 20197 : 1
+2026/01/24-15:12:13.617 1babe Compacting 1@1 + 1@2 files
+2026/01/24-15:12:13.621 1babe Generated table #52@1: 777 keys, 28833 bytes
+2026/01/24-15:12:13.621 1babe Compacted 1@1 + 1@2 files => 28833 bytes
+2026/01/24-15:12:13.623 1babe compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/01/24-15:12:13.623 1babe Delete type=2 #51
+2026/01/24-15:12:13.624 1babe Manual compaction at level-1 from '\x00\x1a\x00\x00\x05' @ 20197 : 1 .. '\x00\x13\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.624 1babe Manual compaction at level-0 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.624 1babe Manual compaction at level-1 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.625 1babe Manual compaction at level-0 from '\x00\x14\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.625 1babe Manual compaction at level-1 from '\x00\x14\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.627 1babe Level-0 table #54: started
+2026/01/24-15:12:13.629 1babe Level-0 table #54: 16720 bytes OK
+2026/01/24-15:12:13.630 1babe Delete type=2 #48
+2026/01/24-15:12:13.630 1babe Delete type=0 #49
+2026/01/24-15:12:13.630 1babe Delete type=2 #39
+2026/01/24-15:12:13.632 1babe Manual compaction at level-0 from '\x00\x15\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x16\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/24-15:12:13.632 1babe Manual compaction at level-1 from '\x00\x15\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x16\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1a\x00\x00\xc8\x08\x00w\x00a\x00m\x00_\x00m\x00e\x00t\x00a' @ 20409 : 1
+2026/01/24-15:12:13.632 1babe Compacting 1@1 + 1@2 files
+2026/01/24-15:12:13.635 1babe Generated table #55@1: 309 keys, 4451 bytes
+2026/01/24-15:12:13.635 1babe Compacted 1@1 + 1@2 files => 4451 bytes
+2026/01/24-15:12:13.636 1babe compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/01/24-15:12:13.637 1babe Delete type=2 #54
+2026/01/24-15:12:13.637 1babe Manual compaction at level-1 from '\x00\x1a\x00\x00\xc8\x08\x00w\x00a\x00m\x00_\x00m\x00e\x00t\x00a' @ 20409 : 1 .. '\x00\x16\x00\x00\x00' @ 0 : 0; will stop at (end)
